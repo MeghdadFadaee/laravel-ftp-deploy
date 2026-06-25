@@ -1,0 +1,62 @@
+{
+    "name": "meghdadfadaee/laravel-ftp-deploy",
+    "description": "Deploy changed Laravel project files over FTP using a sync-state manifest.",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "laravel",
+        "ftp",
+        "deploy",
+        "sync-state"
+    ],
+    "authors": [
+        {
+            "name": "Meghdad Fadaee"
+        }
+    ],
+    "require": {
+        "php": "^8.3",
+        "illuminate/console": "^13.0",
+        "illuminate/contracts": "^13.0",
+        "illuminate/filesystem": "^13.0",
+        "illuminate/routing": "^13.0",
+        "illuminate/support": "^13.0",
+        "laravel/prompts": "^0.3",
+        "league/flysystem-ftp": "^3.0"
+    },
+    "require-dev": {
+        "laravel/pint": "^1.27",
+        "orchestra/testbench": "^11.1",
+        "pestphp/pest": "^4.7",
+        "pestphp/pest-plugin-laravel": "^4.1"
+    },
+    "autoload": {
+        "psr-4": {
+            "MeghdadFadaee\\LaravelFtpDeploy\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "MeghdadFadaee\\LaravelFtpDeploy\\Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "MeghdadFadaee\\LaravelFtpDeploy\\LaravelFtpDeployServiceProvider"
+            ]
+        }
+    },
+    "scripts": {
+        "format": "pint",
+        "test": "pest"
+    },
+    "config": {
+        "sort-packages": true,
+        "allow-plugins": {
+            "pestphp/pest-plugin": true
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
