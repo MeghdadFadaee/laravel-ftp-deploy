@@ -39,6 +39,7 @@ class CallFtpDeployApiCommand extends Command
             $response = Http::acceptJson()
                 ->withToken($token)
                 ->timeout($timeout)
+                ->connectTimeout(min(5, $timeout))
                 ->get($url)
                 ->throw();
 

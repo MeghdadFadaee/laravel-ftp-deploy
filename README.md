@@ -85,6 +85,14 @@ Upload changed files and update the remote sync-state:
 php artisan ftp:deploy --yes
 ```
 
+Refresh the remote server sync-state through the JSON API before deploying:
+
+```bash
+php artisan ftp:deploy --refresh-remote-state --yes
+```
+
+This option calls the same API implementation used by `ftp:api-summary`, then continues the FTP deploy using the refreshed remote state file.
+
 Generate a sync-state file locally:
 
 ```bash
