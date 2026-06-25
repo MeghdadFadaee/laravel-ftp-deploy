@@ -3,6 +3,7 @@
 namespace MeghdadFadaee\LaravelFtpDeploy;
 
 use Illuminate\Support\ServiceProvider;
+use MeghdadFadaee\LaravelFtpDeploy\Console\Commands\CallFtpDeployApiCommand;
 use MeghdadFadaee\LaravelFtpDeploy\Console\Commands\DeployFtpChangedFilesCommand;
 use MeghdadFadaee\LaravelFtpDeploy\Console\Commands\GenerateFtpSyncStateCommand;
 use MeghdadFadaee\LaravelFtpDeploy\Services\ExcludeMatcher;
@@ -25,6 +26,7 @@ class LaravelFtpDeployServiceProvider extends ServiceProvider
     {
         if ($this->app->runningInConsole()) {
             $this->commands([
+                CallFtpDeployApiCommand::class,
                 DeployFtpChangedFilesCommand::class,
                 GenerateFtpSyncStateCommand::class,
             ]);

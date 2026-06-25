@@ -6,6 +6,8 @@ return [
         'local_root' => env('FTP_DEPLOY_LOCAL_ROOT', base_path()),
         'state_path' => env('FTP_DEPLOY_STATE_PATH', 'storage/app/.ftp-deploy-sync-state.json'),
         'api_token' => env('FTP_DEPLOY_API_TOKEN'),
+        'api_url' => env('FTP_DEPLOY_API_URL'),
+        'api_timeout' => (int) env('FTP_DEPLOY_API_TIMEOUT', 30),
         'route' => [
             'enabled' => env('FTP_DEPLOY_ROUTE_ENABLED', true),
             'path' => env('FTP_DEPLOY_ROUTE_PATH', 'ftp/generate-sync-state'),
